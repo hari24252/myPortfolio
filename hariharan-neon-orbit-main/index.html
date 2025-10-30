@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Hariharan | AI Full Stack Developer & CSBS Student</title>
+    <meta name="description" content="AI Full Stack Developer & CSBS Student at Sethu Institute of Technology. Building intelligent, data-driven web systems with React, Node.js, and AI integrations." />
+    <meta name="author" content="Hariharan" />
+    <meta name="keywords" content="AI Developer, Full Stack Developer, React, Node.js, Machine Learning, Portfolio, CSBS Student, Chennai" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Theme Color for PWA -->
+    <meta name="theme-color" content="#000000" />
+    <meta name="msapplication-TileColor" content="#000000" />
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" as="style" />
+    <link rel="preload" href="/src/main.tsx" as="script" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yourportfolio.com/" />
+    <meta property="og:title" content="Hariharan | AI Full Stack Developer" />
+    <meta property="og:description" content="CSBS Student & AI Full Stack Developer building intelligent, data-driven web systems with modern technologies." />
+    <meta property="og:image" content="https://yourportfolio.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://yourportfolio.com/" />
+    <meta property="twitter:title" content="Hariharan | AI Full Stack Developer" />
+    <meta property="twitter:description" content="CSBS Student & AI Full Stack Developer building intelligent systems with React, Node.js, and AI." />
+    <meta property="twitter:image" content="https://yourportfolio.com/twitter-image.jpg" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Hariharan",
+      "jobTitle": "AI Full Stack Developer",
+      "url": "https://yourportfolio.com",
+      "sameAs": [
+        "https://github.com/hari24252",
+        "https://linkedin.com/in/yourprofile"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Sethu Institute of Technology"
+      },
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Sethu Institute of Technology"
+      }
+    }
+    </script>
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    
+    <!-- Performance Hints -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+  </head>
+
+  <body>
+    <!-- Loading Fallback -->
+    <div id="loading-fallback" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #000; display: flex; justify-content: center; align-items: center; z-index: 9999;">
+      <div style="text-align: center; color: #00ffff;">
+        <div style="width: 40px; height: 40px; border: 3px solid #00ffff; border-top: 3px solid transparent; border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto 20px;"></div>
+        <p>Loading Portfolio...</p>
+      </div>
+    </div>
+
+    <div id="root"></div>
+    
+    <script>
+      // Remove loading fallback when app loads
+      window.addEventListener('load', function() {
+        setTimeout(() => {
+          const fallback = document.getElementById('loading-fallback');
+          if (fallback) {
+            fallback.style.opacity = '0';
+            setTimeout(() => fallback.remove(), 500);
+          }
+        }, 1000);
+      });
+    </script>
+    
+    <script type="module" src="/src/main.tsx"></script>
+    
+    <style>
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+    </style>
+  </body>
+</html>
